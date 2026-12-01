@@ -615,4 +615,5 @@
 |  |
 | ------- |
 | [0596-classes-with-at-least-5-students](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0596-classes-with-at-least-5-students) |
+| [1683-invalid-tweets](https://github.com/ajitkumarsaini02/Leetcode/tree/master/1683-invalid-tweets) |
 <!---LeetCode Topics End-->
