@@ -617,4 +617,5 @@
 | [0595-big-countries](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0595-big-countries) |
 | [0596-classes-with-at-least-5-students](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0596-classes-with-at-least-5-students) |
 | [1683-invalid-tweets](https://github.com/ajitkumarsaini02/Leetcode/tree/master/1683-invalid-tweets) |
+| [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/ajitkumarsaini02/Leetcode/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 <!---LeetCode Topics End-->
