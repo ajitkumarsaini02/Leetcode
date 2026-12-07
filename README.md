@@ -619,6 +619,7 @@
 | [0595-big-countries](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0595-big-countries) |
 | [0596-classes-with-at-least-5-students](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0596-classes-with-at-least-5-students) |
 | [1683-invalid-tweets](https://github.com/ajitkumarsaini02/Leetcode/tree/master/1683-invalid-tweets) |
+| [1693-daily-leads-and-partners](https://github.com/ajitkumarsaini02/Leetcode/tree/master/1693-daily-leads-and-partners) |
 | [1757-recyclable-and-low-fat-products](https://github.com/ajitkumarsaini02/Leetcode/tree/master/1757-recyclable-and-low-fat-products) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/ajitkumarsaini02/Leetcode/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 <!---LeetCode Topics End-->
