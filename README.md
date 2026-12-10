@@ -624,4 +624,5 @@
 | [1741-find-total-time-spent-by-each-employee](https://github.com/ajitkumarsaini02/Leetcode/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/ajitkumarsaini02/Leetcode/tree/master/1757-recyclable-and-low-fat-products) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/ajitkumarsaini02/Leetcode/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
+| [3475-dna-pattern-recognition](https://github.com/ajitkumarsaini02/Leetcode/tree/master/3475-dna-pattern-recognition) |
 <!---LeetCode Topics End-->
