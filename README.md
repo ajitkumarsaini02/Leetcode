@@ -42,6 +42,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0480-sliding-window-median](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0480-sliding-window-median) |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
@@ -286,6 +287,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0480-sliding-window-median](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0480-sliding-window-median) |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0609-find-duplicate-file-in-system](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0609-find-duplicate-file-in-system) |
 | [0771-jewels-and-stones](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0771-jewels-and-stones) |
@@ -532,6 +534,7 @@
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0480-sliding-window-median](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0480-sliding-window-median) |
 | [0658-find-k-closest-elements](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0658-find-k-closest-elements) |
 | [0978-longest-turbulent-subarray](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0978-longest-turbulent-subarray) |
 | [1695-maximum-erasure-value](https://github.com/ajitkumarsaini02/Leetcode/tree/master/1695-maximum-erasure-value) |
@@ -545,6 +548,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0480-sliding-window-median](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0480-sliding-window-median) |
 | [0658-find-k-closest-elements](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0658-find-k-closest-elements) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0786-k-th-smallest-prime-fraction) |
 | [1882-process-tasks-using-servers](https://github.com/ajitkumarsaini02/Leetcode/tree/master/1882-process-tasks-using-servers) |
@@ -629,4 +633,8 @@
 | [1795-rearrange-products-table](https://github.com/ajitkumarsaini02/Leetcode/tree/master/1795-rearrange-products-table) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/ajitkumarsaini02/Leetcode/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 | [3475-dna-pattern-recognition](https://github.com/ajitkumarsaini02/Leetcode/tree/master/3475-dna-pattern-recognition) |
+## Treap
+|  |
+| ------- |
+| [0480-sliding-window-median](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0480-sliding-window-median) |
 <!---LeetCode Topics End-->
