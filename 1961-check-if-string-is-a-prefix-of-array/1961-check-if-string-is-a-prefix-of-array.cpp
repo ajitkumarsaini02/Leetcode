@@ -11,7 +11,7 @@ public:
                 return true;
             }
             if(s.size() < w.size()){
-                break;
+                return false;
             }
         }
 
