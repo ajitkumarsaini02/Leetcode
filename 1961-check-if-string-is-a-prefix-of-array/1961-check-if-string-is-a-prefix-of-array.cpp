@@ -10,9 +10,7 @@ public:
             if (s == w) {
                 return true;
             }
-            if(s.size() < w.size()){
-                return false;
-            }
+          
         }
 
         return false;
