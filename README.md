@@ -114,6 +114,7 @@
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/ajitkumarsaini02/Leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3693-climbing-stairs-ii](https://github.com/ajitkumarsaini02/Leetcode/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ajitkumarsaini02/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/ajitkumarsaini02/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ajitkumarsaini02/Leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/ajitkumarsaini02/Leetcode/tree/master/3886-sum-of-sortable-integers) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ajitkumarsaini02/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -133,6 +134,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/ajitkumarsaini02/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3028-ant-on-the-boundary](https://github.com/ajitkumarsaini02/Leetcode/tree/master/3028-ant-on-the-boundary) |
 | [3360-stone-removal-game](https://github.com/ajitkumarsaini02/Leetcode/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/ajitkumarsaini02/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -309,6 +311,7 @@
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/ajitkumarsaini02/Leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ajitkumarsaini02/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/ajitkumarsaini02/Leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3842-toggle-light-bulbs](https://github.com/ajitkumarsaini02/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -347,6 +350,7 @@
 | [3074-apple-redistribution-into-boxes](https://github.com/ajitkumarsaini02/Leetcode/tree/master/3074-apple-redistribution-into-boxes) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ajitkumarsaini02/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/ajitkumarsaini02/Leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3842-toggle-light-bulbs](https://github.com/ajitkumarsaini02/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/ajitkumarsaini02/Leetcode/tree/master/3886-sum-of-sortable-integers) |
 ## Counting Sort
 |  |
