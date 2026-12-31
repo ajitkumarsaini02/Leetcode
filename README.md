@@ -659,4 +659,8 @@
 |  |
 | ------- |
 | [0480-sliding-window-median](https://github.com/ajitkumarsaini02/Leetcode/tree/master/0480-sliding-window-median) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/ajitkumarsaini02/Leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
